@@ -4,6 +4,8 @@ In our case, the **Name** is sort of an *Id* you can give to an object, so, the 
 
 And the **Tags** are a series of *classes* many objects may belong to. Use this property to group objects by a certain characteristic. Any single object can have many tags and there are events for the addition or removal of tags, allowing to do lots of changes to an object as soon as a tag is added/removed, just like HTML when you add/remove a class from an element.
 
+[Download](https://www.construct.net/co/construct-2/addons/167/identity)
+
 # Properties
 
 | Name | Description |
@@ -37,3 +39,5 @@ And the **Tags** are a series of *classes* many objects may belong to. Use this 
 |------|-------------|--------|
 | **Name** | Return the name given to this instance. | |
 | **Has tag** | Returns 1 if this instance has the given tag, 0 otherwise. | **Tag:** The tag name to find. |
+
+[Download](https://www.construct.net/co/construct-2/addons/167/identity)
